@@ -1,0 +1,19 @@
+# dependencies
+node_modules
+
+# next.js
+.next/
+out/
+next-env.d.ts
+
+# production
+build/
+
+# misc
+.DS_Store
+*.log
+*.tsbuildinfo
+
+# local vendored assets (optional — CC0, re-download with scripts/download_assets.sh)
+# public/assets/models/**/*.glb
+# public/assets/models/*/Textures/*.png
